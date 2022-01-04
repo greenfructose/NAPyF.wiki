@@ -23,7 +23,8 @@ Run the server with the default app
 ### Add Apps
 1. Run begin.py with -n flag for new app, must include name of app
 `python begin.py -n <name_of_app>`
-2. Setup routes and write the request functions.
+2. Setup [routes](https://github.com/greenfructose/NAPyF/wiki/Routes) and write the request functions.
+3. In ActiveApps.py, import your app and add to ACTIVE_APPS to allow route registration
 
 ### Delete Apps
 1. Run begin.py with -k flag for new app, must include name of app
