@@ -6,8 +6,9 @@ Turtorial will be made as I develop, mainly so that I can remeber how this all w
 ### Install
 
 Prerequisites:
-Python 3.9 or higher
-Pip 21.1.2 or higher
+Python 3.9 or higher,
+Pip 21.1.2 or higher,
+I reccomend using a virtual environment.
 
 1. Clone into the repo
 `git clone https://github.com/greenfructose/NAPyF.git`
