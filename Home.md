@@ -1,3 +1,4 @@
+![NAPyF Logo](https://github.com/greenfructose/NAPyF/blob/main/global_static/images/NAPyF-Alpha.png)
 # Welcome to the NAPyF wiki!
 
 Turtorial will be made as I develop, mainly so that I can remeber how this all works.
